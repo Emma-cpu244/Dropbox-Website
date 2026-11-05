@@ -1,0 +1,193 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.nav-bar{
+    width: 100%;
+    height: 10vh;
+    border-bottom: 1px solid #EEE9E2;
+}
+.body1{
+    width: 100%;
+    height: auto;
+    background-color: #F7F5F2;
+}
+.body1a{
+    display: flex;
+    gap: 85px;
+    padding: 30px 100px 50px 100px;
+}
+.body1a-i{
+margin-top: 200px;
+}
+.body1a-i h1{
+    font-family: Schibsted Grotesk;
+    font-size: 40px;
+    font-weight: 600;
+    color: #1E1919;
+    width: 350px;
+    margin-bottom: 20px;
+
+}
+.body1a-i p{
+    font-family: Hanken Grotesk;
+    font-size: 20px;
+    font-weight: 400;
+    color: #524A3E;
+    width: 500px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+.body1a-iI{
+    width: 250px;
+    height: 73px;
+    background-color: #0061FE;
+    display: flex;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+.body1a-iI span{
+    color: #F7F5F2;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: Hanken Grotesk;
+    width: 150px;
+    height: 30px;
+    display: block;
+}
+.body1a-iI i{
+    color: #F7F5F2;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: Hanken Grotesk;
+}
+.body1a-ii img{
+    width: 730px;
+}
+.body1b h2{
+    color: #1E1919;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+    padding-bottom: 30px;
+}
+.logos-container{
+    width: 100%;
+    overflow: hidden;
+    padding-bottom: 80px
+}
+.logos{
+    width: max-content;
+    
+    display: flex;
+    animation: scroll 50s linear infinite;
+}
+.logos-group{
+    display: flex;
+    gap: 80px;
+    padding-right: 80px;
+    flex-shrink: 0;
+}
+@keyframes scroll {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-50%);
+    }
+}
+.logos-container:hover .logos{
+    animation-play-state: paused;
+}
+.body2{
+    width: 100%;
+    padding: 50px 200px 50px 200px;
+    background-color: #1E1919;
+}
+.body2a{
+    text-align: center;
+}
+.body2ap1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: #F7F5F2;
+}
+.body2a h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 43px;
+    font-weight: 400;
+    color: #F7F5F2;
+    width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+.body2a p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: #F7F5F2;
+    width: 820px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 80px;
+}
+.pic{
+    margin-bottom: 10px;
+}
+.pic img{
+    width: 50px;
+}
+.body2biI h3{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #F7F5F2;
+    margin-bottom: 10px;
+}
+.body2biI p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: #F7F5F2;
+    margin-bottom: 10px;
+    width: 370px;
+}
+.body2biI p a{
+    color: #F7F5F2;
+}
+.body2biI p a:hover{
+    text-decoration: none;
+}
+.ehn{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-size: 17px;
+   font-weight: 400;
+   color: #F7F5F2; 
+   text-decoration-thickness: 0.5px;
+   text-decoration-color: #EEE9E2;
+}
+.ehn:hover{
+    text-decoration-thickness: 1px;
+    
+}
+.ehn i{
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+.ehn:hover i{
+    transform: translateX(10px);
+}
+.body2bi{
+    display: flex;
+    gap: 50px;
+    margin-bottom: 70px;
+}
