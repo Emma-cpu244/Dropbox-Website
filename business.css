@@ -8,6 +8,9 @@
     height: 10vh;
     border-bottom: 1px solid #EEE9E2;
     background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 200;
 }
 .body1{
     padding: 50px 150px 50px 150px;
