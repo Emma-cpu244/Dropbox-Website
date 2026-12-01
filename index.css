@@ -88,7 +88,6 @@ margin-top: 200px;
 }
 .logos{
     width: max-content;
-    
     display: flex;
     animation: scroll 50s linear infinite;
 }
